@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./cores.css">
+
+    <title>Minha Rede Social</title>
+    <style>
+        /* Reset de estilos */
+        body, h1, p, ul, ol, li, a, img, section, div, header, nav, footer {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            font-size: 100%;
+            font: inherit;
+            vertical-align: baseline;
+        }
+       
+        /* Estilos para elementos */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body class="azulClaro_bg">
+    <header class="azulEscuro_bg">
+        <h1 class="azul">Meow Espaço 🐱‍🚀</h1>
+        <nav>
+            <ul class="cianoEscuro">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Perfil</a></li>
+                <li><a href="#Amigos">Amigos</a></li>
+                <li><a href="#Mensagens">Mensagens</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 class="roxo">Postagens Recentes</h2>
+            <article class="magenta">
+                <h3>Gato fofo 😻</h3>
+                <p><img src="imgCache/gato.gif" alt="gato beijando voce" width="100%" height="auto"></p>
+            </article>
+            <article class="magenta">
+                <h3>Gato bravo 😾</h3>
+                <p><img src="imgCache/gatobravo.gif" alt="gato bravo encarando" width="100%" height="auto"></p>
+            </article>
+        </section>
+        <section class="verde" id="Amigos">
+            <h2>Amigos Online</h2>
+            <ul>
+                <li><a href="#Amigos">Gato Bucciarati</a></li>
+                    <p><img src="imgCache/gatoBucciarati.jpg" alt="gato fazendo cosplay" width="10%" height="auto"></p>
+                <li><a href="#Amigos">Gato Aranha</a></li>
+                    <p><img src="imgCache/gatoAranha.jpg" alt="gato vestido de homem-aranha" width="10%" height="auto"></p>
+                <li><a href="#Amigos">Gato Triste</a></li>
+                    <p><img src="imgCache/gatoTriste.jpg" alt="gato deitado triste" width="10%" height="auto"></p>
+                <li><a href="#gatoSecreto">Gato Secreto</a></li>
+                    <p><img src="imgCache/gatoSecreto.jpg" alt="gato agente secreto" width="10%" height="auto"></p>
+            </ul>
+        </section>
+        <section class="verdeClaro" id="Mensagens">
+            <h2>Mensagens</h2>
+            <h4>Gato Secreto</h4>
+                <p><img src="imgCache/gatoSecreto.jpg" alt="gato agente secreto" width="10%" height="auto"></p>
+            <ul id="gatoSecreto" class="preto">
+                <li><...> Agente P? Agente P!!!</li>
+                <li><...> Responda Agente P.</li>
+                <li><...> Agente P, temos um problema...</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="amarelo">
+        <p>&copy; 2023 Minha Rede Social. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

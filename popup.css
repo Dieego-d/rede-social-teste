@@ -1,0 +1,42 @@
+/* popup.css */
+
+.popup-janela {
+	display: none;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	padding: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+	border-radius: 6pt;
+	z-index: 1000;
+	background-color: white;
+}
+
+.popup-titulo {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1px 0px 1px 6px;
+	margin: 0px;
+	border-bottom: 1px solid #ddd;
+	border-radius: 4pt;
+	background-color: royalblue;
+	color: white;
+	font-family: Constantia, Candara, Cambria, Arial;
+}
+
+.popup-fechar {
+	cursor: pointer;
+	background: none;
+	border: none;
+	font-size: 1.1em;
+}
+
+.popup-fechar:hover {
+	background-color: transparent;
+}
+.popup-texto {
+	/* Caso texto da pop-up precise de Características especiais */
+	padding: 0.4em;
+}
